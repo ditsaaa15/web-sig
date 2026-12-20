@@ -6,7 +6,7 @@
 <title>WebGIS Pendidikan Rembang</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&family=Open+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261220">
 </head>
 <body>
 <div class="top"><span>Studi Kasus SIG | Kabupaten Rembang, Jawa Tengah</span><span>Data BPS 2023</span></div>
@@ -14,7 +14,7 @@
   <b>PendidikanRembang</b>
   <button id="hb" type="button" aria-label="Menu" aria-expanded="false">☰</button>
   <nav>
-    <a href="#beranda">Beranda</a><a href="#latar">Latar Belakang</a><a href="#peta">Peta</a><a href="#analisis">Analisis</a><a href="#data">Data</a><a href="#metode">Metodologi</a><a href="#tim">Tim</a><a href="#kontak">Kontak</a>
+    <a href="#beranda">Beranda</a><a href="#latar">Latar Belakang</a><a href="#peta">Peta</a><a href="#analisis">Analisis</a><a href="#data">Data</a><a href="#metode">Metodologi</a><a href="#referensi">Referensi</a><a href="#kontak">Kontak</a>
   </nav>
   <a class="btn" href="#peta">Buka Peta</a>
 </header>
@@ -114,12 +114,6 @@
   <p>Data BPS Kabupaten Rembang (tahun 2023) diklasifikasikan menjadi empat kelas dengan metode interval sama: lebar kelas = (maksimum − minimum + 1) ÷ 4, dibulatkan ke atas, sehingga batas kelas dihitung otomatis untuk setiap layer. Peta web dibuat dengan Leaflet.</p>
 </section>
 
-<section id="tim">
-  <div class="lbl">Tim</div>
-  <h2>Penyusun</h2>
-  <div class="cards"><div>Ditsa Ardiva Prananda Putra</div><div>Bambang Agus Herlambang</div><div>Ahmad Khoirul Anam</div></div>
-</section>
-
 <section id="rekomendasi">
   <div class="lbl">Rekomendasi</div>
   <h2>Tindak Lanjut</h2>
@@ -130,15 +124,59 @@
   </div>
 </section>
 
-<section id="kontak">
-  <div class="lbl">Kontak</div>
-  <h2>Hubungi Kami</h2>
-  <p style="text-align:center">24670065@std.upgris.ac.id<br>Universitas PGRI Semarang, Jl. Sidodadi Timur 24, Semarang</p>
+<section id="referensi">
+  <div class="lbl">Referensi</div>
+  <h2>Daftar Pustaka</h2>
+  <div class="refs">
+<div class="ref"><b>[1]</b><p>Republik Indonesia. (2003). <i>Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional</i>. Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78.</p></div>
+<div class="ref"><b>[2]</b><p>BPS Kabupaten Rembang. (2024). <i>Kabupaten Rembang dalam angka 2024</i>. Rembang: BPS Kabupaten Rembang.</p></div>
+<div class="ref"><b>[3]</b><p>Databoks Katadata. (2025). 30,160 residents of Rembang have higher education by the end of 2024. <a href="https://databoks.katadata.co.id/en/demographics/statistics/aeedb66cbe9d449/30160-residents-of-rembang-have-higher-education-by-the-end-of-2024" target="_blank" rel="noopener">https://databoks.katadata.co.id/en/demographics/statistics/aeedb66cbe9d449/30160-residents-of-rembang-have-higher-education-by-the-end-of-2024</a></p></div>
+<div class="ref"><b>[4]</b><p>Databoks Katadata. (n.d.). <i>Average length of schooling in Rembang rises to 7.89 years</i>. <a href="https://databoks.katadata.co.id/en/consumer-services/statistics/777b4b3db514405/average-length-of-schooling-in-rembang-rises-to-789-years" target="_blank" rel="noopener">https://databoks.katadata.co.id/en/consumer-services/statistics/777b4b3db514405/average-length-of-schooling-in-rembang-rises-to-789-years</a></p></div>
+<div class="ref"><b>[5]</b><p>Penchansky, R., &amp; Thomas, J. W. (1981). The concept of access: Definition and relationship to consumer satisfaction. <i>Medical Care, 19</i>(2), 127–140. <a href="https://doi.org/10.1097/00005650-198102000-00001" target="_blank" rel="noopener">https://doi.org/10.1097/00005650-198102000-00001</a></p></div>
+<div class="ref"><b>[6]</b><p>Republik Indonesia. (2014). <i>Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah</i>. Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244.</p></div>
+<div class="ref"><b>[7]</b><p>Longley, P. A., Goodchild, M. F., Maguire, D. J., &amp; Rhind, D. W. (2015). <i>Geographic information science and systems</i> (4th ed.). Hoboken, NJ: Wiley.</p></div>
+<div class="ref"><b>[8]</b><p>Prahasta, E. (2009). <i>Sistem informasi geografis: Konsep-konsep dasar (perspektif geodesi &amp; geomatika)</i>. Bandung: Informatika.</p></div>
+<div class="ref"><b>[9]</b><p>Rizal, S., &amp; Syaibana, P. L. D. (2022). Analisis keterjangkauan dan pola persebaran SMA/MA negeri di Kabupaten Banyuwangi menggunakan analisis buffering dan nearest neighbor pada aplikasi Q-GIS. <i>Techno.Com, 21</i>(2), 355–363.</p></div>
+<div class="ref"><b>[10]</b><p>Risnandar, I. (2017). <i>Evaluasi lokasi sekolah di Kecamatan Agrabinta Kabupaten Cianjur dengan menggunakan sistem informasi geografis</i>. Universitas Pendidikan Indonesia.</p></div>
+<div class="ref"><b>[11]</b><p>Suryani, S., Sasongko, P. S., &amp; Suharto, E. (2011). Sistem informasi geografis pemetaan sekolah tingkat pendidikan dasar dan menengah di Kota Serang. <i>Jurnal Masyarakat Informatika, 2</i>(3), 39–50.</p></div>
+<div class="ref"><b>[12]</b><p>Purnomo, D. S. (2025). <i>Sistem informasi geografis pemetaan sekolah menggunakan metode K-Means clustering (studi kasus: Sekolah di Kecamatan Lumbir Banyumas)</i> (Skripsi). Universitas Amikom Purwokerto.</p></div>
+<div class="ref"><b>[13]</b><p>Ghani, S. A., &amp; Rahmi, L. (2024). Pemetaan sebaran dan analisis jangkauan pelayanan fasilitas pendidikan menggunakan GIS di Kecamatan Rengat Barat. <i>Jurnal Pendidikan Tambusai, 8</i>(2), 19371–19382. <a href="https://doi.org/10.31004/jptam.v8i2.15238" target="_blank" rel="noopener">https://doi.org/10.31004/jptam.v8i2.15238</a></p></div>
+<div class="ref"><b>[14]</b><p>Dani, S., Herlambang, B. A., &amp; Anam, A. K. (2026). Sistem informasi geografis tempat peribadatan dan data pemeluk agama di Kecamatan Semarang Barat. <i>Jurnal Multidisiplin Ilmu Akademik, 3</i>(1), 584–593. <a href="https://doi.org/10.61722/jmia.v3i1.8104" target="_blank" rel="noopener">https://doi.org/10.61722/jmia.v3i1.8104</a></p></div>
+<div class="ref"><b>[15]</b><p>Luo, W., &amp; Wang, F. (2003). Measures of spatial accessibility to health care in a GIS environment: Synthesis and a case study in the Chicago region. <i>Environment and Planning B: Planning and Design, 30</i>(6), 865–884. <a href="https://doi.org/10.1068/b29120" target="_blank" rel="noopener">https://doi.org/10.1068/b29120</a></p></div>
+<div class="ref"><b>[16]</b><p>QGIS Development Team. (n.d.). <i>QGIS geographic information system</i>. Open Source Geospatial Foundation. <a href="https://qgis.org" target="_blank" rel="noopener">https://qgis.org</a></p></div>
+<div class="ref"><b>[17]</b><p>Sugiyono. (2019). <i>Metode penelitian dan pengembangan (research and development/R&amp;D)</i> (4th ed.). Bandung: Alfabeta.</p></div>
+<div class="ref"><b>[18]</b><p>LapakGIS. (2026). <i>Batas kecamatan (AR) edisi Juli 2026</i> [Data shapefile]. <a href="https://lapakgis.com" target="_blank" rel="noopener">https://lapakgis.com</a></p></div>
+<div class="ref"><b>[19]</b><p>Brewer, C. A., &amp; Pickle, L. (2002). Evaluation of methods for classifying epidemiological data on choropleth maps in series. <i>Annals of the Association of American Geographers, 92</i>(4), 662–681. <a href="https://doi.org/10.1111/1467-8306.00310" target="_blank" rel="noopener">https://doi.org/10.1111/1467-8306.00310</a></p></div>
+<div class="ref"><b>[20]</b><p>Slocum, T. A., McMaster, R. B., Kessler, F. C., &amp; Howard, H. H. (2009). <i>Thematic cartography and geovisualization</i> (3rd ed.). Upper Saddle River, NJ: Pearson Prentice Hall.</p></div>
+<div class="ref"><b>[21]</b><p>Smith, R. M. (1986). Comparing traditional methods for selecting class intervals on choropleth maps. <i>The Professional Geographer, 38</i>(1), 62–67.</p></div>
+  </div>
 </section>
 
-<footer>Universitas PGRI Semarang · WebGIS Pendidikan Kabupaten Rembang</footer>
+<section id="kontak">
+  <div class="kontak">
+    <span class="pill">KONTAK</span>
+    <h2>Kirim Masukan</h2>
+    <div class="id">
+      <div><small>NAMA</small>Ditsa Ardiva Prananda Putra</div>
+      <div><small>NIM</small>24670065</div>
+      <div><small>KELAS</small>Informatika / V / B</div>
+      <div><small>INSTANSI</small>Universitas PGRI Semarang</div>
+    </div>
+    <p>Punya saran atau menemukan data yang perlu diperbaiki? Kirimkan pesan melalui email.</p>
+    <a class="kirim" href="mailto:24670065@std.upgris.ac.id?subject=Masukan%20WebGIS%20Pendidikan%20Rembang">Kirim Pesan</a>
+  </div>
+</section>
+
+<footer>
+  <div class="fcols">
+    <div><b>PendidikanRembang</b><p>Studi kasus Sistem Informasi Geografis. Persebaran jumlah guru, murid, dan sekolah SD, SMP, SMA, dan SMK di Kabupaten Rembang tahun 2023.</p></div>
+    <div><b>Navigasi</b><a href="#latar">Latar Belakang</a><a href="#peta">Peta Interaktif</a><a href="#analisis">Analisis</a><a href="#data">Tabel Data</a><a href="#referensi">Referensi</a></div>
+    <div><b>Sumber Data</b><a href="https://rembangkab.bps.go.id" target="_blank" rel="noopener">BPS Kabupaten Rembang, Kabupaten Rembang dalam Angka 2024</a><a href="https://lapakgis.com" target="_blank" rel="noopener">LapakGIS (batas kecamatan)</a><a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a></div>
+  </div>
+  <div class="fbot">Universitas PGRI Semarang · WebGIS Pendidikan Kabupaten Rembang</div>
+</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="js/data.js"></script>
-<script src="js/app.js"></script>
+<script src="js/data.js?v=20261220"></script>
+<script src="js/app.js?v=20261220"></script>
 </body>
 </html>
