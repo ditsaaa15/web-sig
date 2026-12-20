@@ -64,3 +64,42 @@ header{max-height:100vh;overflow-y:auto}
 .box i{width:11px;height:8px}
 .nm{font-size:9px;padding:0}
 }
+
+/* ---------- tabel data interaktif & tambahan ---------- */
+.sub{text-align:center;color:#667;margin:4px 0 14px}
+#peta .sub{margin-bottom:16px}
+.scroll{overflow-x:auto}
+h3.th{margin:34px 0 0;text-align:center;font-size:22px}
+.cards.left>div{text-align:left}
+table.src td,table.src th{text-align:left;vertical-align:top}
+table.src th{background:#2E1065}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.tab{border:1px solid #6D28D9;background:#fff;color:#6D28D9;border-radius:20px;padding:6px 16px;font:600 13px 'Open Sans',sans-serif;cursor:pointer}
+.tab.on{background:#6D28D9;color:#fff}
+.tools{display:flex;gap:10px;margin:8px 0 12px}
+.tools input{flex:1;min-width:0;padding:12px 14px;border:1px solid #ccd;border-radius:8px;font:inherit}
+.tools .btn{border-radius:8px;white-space:nowrap}
+.dt{min-width:720px;font-size:14px}
+.dt th{cursor:pointer;user-select:none;white-space:nowrap;position:sticky;top:0}
+.dt th.on{background:#4C1D95}
+.dt td{text-align:right}
+.dt td.l{text-align:left;font-weight:600}
+.dt th:first-child{text-align:left}
+.dt td:first-child,.dt th:first-child{position:sticky;left:0;background:#fff;z-index:1}
+.dt th:first-child{background:#6D28D9}
+.dt tbody tr{cursor:pointer}
+.dt tbody tr:hover td{background:#F5F3FF}
+.dt tbody tr.sel td{background:#EDE9FE}
+.dt tbody tr:focus{outline:2px solid #0891B2;outline-offset:-2px}
+.dt tfoot td{font-weight:700;background:#F5F3FF}
+.kls{padding:2px 9px;border-radius:12px;font-size:12px;font-weight:600;border:1px solid #6baed6}
+.k0{background:#eff3ff}.k1{background:#bdd7e7}.k2{background:#6baed6;color:#fff}.k3{background:#2171b5;color:#fff}
+.bar{width:100%;border:0;background:none;font:inherit;color:inherit;cursor:pointer;text-align:left;padding:2px 4px;border-radius:6px}
+.bar:hover{background:#F5F3FF}
+.insight{margin-top:24px;background:#FFF7E8;border-left:4px solid #E8A33D;border-radius:8px;padding:14px 18px;line-height:1.6}
+.pp{font-size:12px;margin:6px 0}.pp td,.pp th{padding:2px 6px}
+.pp th{background:#6D28D9}
+.pp td{text-align:center}
+#st-s,#st-m,#st-g{display:block}
+@media(max-width:860px){.tools{flex-direction:column}.dt{font-size:13px}}
+table.src{min-width:640px}
