@@ -1,11 +1,144 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WebGIS Pendidikan Rembang</title>
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebGIS Pendidikan Rembang</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&family=Open+Sans:wght@400;600&display=swap"><link rel="stylesheet" href="css/style.css"></head><body><div class="top"><span>Studi Kasus SIG | Kabupaten Rembang, Jawa Tengah</span><span>Data BPS 2024</span></div><header><b>PendidikanRembang</b><button id="hb" type="button" aria-label="Menu" aria-expanded="false">☰</button><nav><a href="#beranda">Beranda</a><a href="#latar">Latar Belakang</a><a href="#peta">Peta</a><a href="#analisis">Analisis</a><a href="#data">Data</a><a href="#metode">Metodologi</a><a href="#tim">Tim</a><a href="#kontak">Kontak</a></nav><a class="btn" href="#peta">Buka Peta</a></header>
-<section id="beranda"><span class="badge">WEBGIS · ANALISIS SPASIAL</span><h1>Persebaran Fasilitas Pendidikan<br>Kabupaten Rembang</h1><p>Memetakan SD, SMP, SMA, SMK, dan perguruan tinggi di 14 kecamatan.</p><form id="cari"><select id="pilih"><option value="">Pilih kecamatan...</option></select><button>Lihat di Peta</button></form></section>
-<section id="latar"><div class="lbl">Latar Belakang</div><h2>Pendidikan di Kabupaten Rembang</h2><p>Data satuan pendidikan per kecamatan umumnya disajikan dalam tabel sehingga perbedaan antarwilayah sulit dibaca secara keruangan. Studi ini memetakannya dengan Sistem Informasi Geografis.</p><div class="cards stat"><div><h3>14</h3>Kecamatan Dipetakan</div><div><h3>416</h3>Satuan Pendidikan</div><div><h3>274</h3>Sekolah Dasar</div><div><h3>5</h3>Jenjang</div></div></section><section id="tujuan"><div class="lbl">Tujuan Penelitian</div><h2>Apa yang Ingin Dijawab?</h2><div class="cards"><div><h3>Pemetaan Sebaran</h3>Memetakan SD sampai perguruan tinggi di 14 kecamatan.</div><div><h3>Analisis Persebaran</h3>Menemukan pusat konsentrasi dan kecamatan dengan unit paling sedikit.</div><div><h3>Rekomendasi</h3>Menunjukkan wilayah yang perlu ditinjau lebih lanjut.</div></div></section><section id="jenjang"><div class="lbl">Parameter Jenjang</div><h2>Yang Dipetakan</h2><div class="cards"><div><h3>SD</h3>274 unit</div><div><h3>SMP</h3>84 unit</div><div><h3>SMA</h3>31 unit</div><div><h3>SMK</h3>22 unit</div><div><h3>Perguruan Tinggi</h3>5 unit</div></div></section><section id="peta"><div class="lbl">Peta Interaktif</div><h2>Sebaran Fasilitas Pendidikan</h2><div id="m"></div></section>
-<section id="analisis"><div class="lbl">Analisis</div><h2>Hubungan Jumlah SD & SMP</h2><div class="cards"><div><h3>Diagram Pencar SD vs SMP</h3><svg id="sc" viewBox="0 0 360 240" width="100%"></svg></div><div><h3>Hasil Uji Korelasi</h3>Koefisien Pearson (r)<h2 id="r"></h2><p id="r2"></p>Korelasi deskriptif, tanpa uji signifikansi.</div></div><h3>Korelasi Antarjenjang (Pearson r)</h3><div style="overflow-x:auto"><table id="kor"></table></div><p>Deskriptif, 14 kecamatan, tanpa uji signifikansi.</p><h3>Total Satuan Pendidikan per Kecamatan</h3><div id="g"></div></section><section id="data"><div class="lbl">Data</div><h2>Tabel per Kecamatan</h2><div style="overflow-x:auto"><table id="t"></table></div></section>
-<section id="metode"><div class="lbl">Metodologi</div><h2>Alur Pengolahan Data</h2><p>Data BPS Kabupaten Rembang (2024) diklasifikasikan menjadi empat kelas dengan metode interval sama. Peta web dibuat dengan Leaflet, batas wilayah dari repo JfrAziz/indonesia-district.</p></section>
-<section id="tim"><div class="lbl">Tim</div><h2>Penyusun</h2><div class="cards"><div>Ditsa Ardiva Prananda Putra</div><div>Bambang Agus Herlambang</div><div>Ahmad Khoirul Anam</div></div></section>
-<section id="rekomendasi"><div class="lbl">Rekomendasi</div><h2>Tindak Lanjut</h2><div class="cards"><div><h3>Tinjau Wilayah</h3>Gunem dan Sluke (19 unit) layak ditinjau lebih dulu.</div><div><h3>Pendidikan Menengah</h3>Gunem dan Pancur belum memiliki SMA.</div><div><h3>Penelitian Lanjutan</h3>Tambahkan jumlah penduduk usia sekolah dan jarak tempuh.</div></div></section><section id="kontak"><div class="lbl">Kontak</div><h2>Hubungi Kami</h2><p style="text-align:center">24670065@std.upgris.ac.id<br>Universitas PGRI Semarang, Jl. Sidodadi Timur 24, Semarang</p></section><footer>Universitas PGRI Semarang · WebGIS Pendidikan Kabupaten Rembang</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="js/data.js"></script>
-<script src="js/app.js"></script></body></html>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&family=Open+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top"><span>Studi Kasus SIG | Kabupaten Rembang, Jawa Tengah</span><span>Data BPS 2023</span></div>
+<header>
+  <b>PendidikanRembang</b>
+  <button id="hb" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#beranda">Beranda</a><a href="#latar">Latar Belakang</a><a href="#peta">Peta</a><a href="#analisis">Analisis</a><a href="#data">Data</a><a href="#metode">Metodologi</a><a href="#tim">Tim</a><a href="#kontak">Kontak</a>
+  </nav>
+  <a class="btn" href="#peta">Buka Peta</a>
+</header>
+
+<section id="beranda">
+  <span class="badge">WEBGIS · ANALISIS SPASIAL</span>
+  <h1>Persebaran Fasilitas Pendidikan<br>Kabupaten Rembang</h1>
+  <p>Memetakan jumlah sekolah, murid, dan guru jenjang SD, SMP, SMA, dan SMK di 14 kecamatan (data 2023).</p>
+  <form id="cari"><select id="pilih"><option value="">Pilih kecamatan...</option></select><button>Lihat di Peta</button></form>
+</section>
+
+<section id="latar">
+  <div class="lbl">Latar Belakang</div>
+  <h2>Pendidikan di Kabupaten Rembang</h2>
+  <p>Data satuan pendidikan per kecamatan umumnya disajikan dalam tabel sehingga perbedaan antarwilayah sulit dibaca secara keruangan. Studi ini memetakannya dengan Sistem Informasi Geografis.</p>
+  <div class="cards stat">
+    <div><h3>14</h3>Kecamatan Dipetakan</div>
+    <div><h3 id="st-s">–</h3>Sekolah</div>
+    <div><h3 id="st-m">–</h3>Murid</div>
+    <div><h3 id="st-g">–</h3>Guru</div>
+  </div>
+</section>
+
+<section id="tujuan">
+  <div class="lbl">Tujuan Penelitian</div>
+  <h2>Apa yang Ingin Dijawab?</h2>
+  <div class="cards">
+    <div><h3>Pemetaan Sebaran</h3>Memetakan sekolah, murid, dan guru SD sampai SMK di 14 kecamatan.</div>
+    <div><h3>Analisis Persebaran</h3>Menemukan pusat konsentrasi dan kecamatan dengan sekolah paling sedikit.</div>
+    <div><h3>Rekomendasi</h3>Menunjukkan wilayah yang perlu ditinjau lebih lanjut.</div>
+  </div>
+</section>
+
+<section id="jenjang">
+  <div class="lbl">Parameter Jenjang</div>
+  <h2>Yang Dipetakan</h2>
+  <div class="cards">
+    <div><h3>SD</h3><span id="jn-SD"></span></div>
+    <div><h3>SMP</h3><span id="jn-SMP"></span></div>
+    <div><h3>SMA</h3><span id="jn-SMA"></span></div>
+    <div><h3>SMK</h3><span id="jn-SMK"></span></div>
+  </div>
+</section>
+
+<section id="peta">
+  <div class="lbl">Peta Interaktif</div>
+  <h2>Sebaran Fasilitas Pendidikan</h2>
+  <p class="sub">Pilih layer di kanan atas (SD, SMP, SMA, SMK, total sekolah, total murid, total guru). Klik kecamatan untuk rincian.</p>
+  <div id="m"></div>
+</section>
+
+<section id="analisis">
+  <div class="lbl">Analisis</div>
+  <h2>Hubungan Jumlah SD &amp; SMP</h2>
+  <div class="cards">
+    <div><h3>Diagram Pencar SD vs SMP</h3><svg id="sc" viewBox="0 0 360 240" width="100%"></svg><small>Klik titik untuk melihat kecamatan di peta.</small></div>
+    <div><h3>Hasil Uji Korelasi</h3>Koefisien Pearson (r)<h2 id="r"></h2><p id="r2"></p>Korelasi deskriptif, tanpa uji signifikansi.</div>
+  </div>
+  <h3>Korelasi Antarvariabel (Pearson r)</h3>
+  <div class="scroll"><table id="kor"></table></div>
+  <p>Deskriptif, 14 kecamatan, tanpa uji signifikansi.</p>
+  <h3>Total Sekolah per Kecamatan</h3>
+  <div id="g"></div>
+  <div id="hasil" class="insight"></div>
+</section>
+
+<section id="data">
+  <div class="lbl">Data</div>
+  <h2>Data Spasial dan Non Spasial</h2>
+  <div class="scroll">
+    <table class="src">
+      <thead><tr><th>Data</th><th>Jenis</th><th>Isi / atribut</th><th>Sumber</th></tr></thead>
+      <tbody>
+        <tr><td>Batas administrasi kecamatan Kab. Rembang</td><td>Spasial (poligon)</td><td>Geometri 14 kecamatan; layer dasar dan target join dengan nama kecamatan</td><td><a href="https://lapakgis.com" target="_blank" rel="noopener">LapakGIS</a></td></tr>
+        <tr><td>Jumlah sekolah, murid, dan guru 2023</td><td>Non-spasial (tabel)</td><td>12 tabel: SD, SMP, SMA, SMK × (sekolah, murid, guru); masing-masing negeri, swasta, jumlah</td><td>BPS Kabupaten Rembang, <i>Kabupaten Rembang dalam Angka 2024</i></td></tr>
+        <tr><td>Tujuh layer peta</td><td>Spasial + atribut (hasil join)</td><td>SD, SMP, SMA, SMK, total sekolah, total murid, total guru; empat kelas interval sama</td><td>Hasil olahan sendiri</td></tr>
+        <tr><td>Indikator turunan</td><td>Non-spasial (hitungan)</td><td>Murid per guru, murid per sekolah, persentase sekolah swasta</td><td>Hasil olahan sendiri</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="cards left">
+    <div><h3>Validasi data</h3>Seluruh 168 nilai terisi. Jumlah negeri + swasta sama dengan kolom jumlah, dan penjumlahan 14 kecamatan sama dengan total Kab. Rembang pada seluruh 12 tabel sumber.</div>
+    <div><h3>Catatan</h3>Data mencakup jenjang SD sampai SMK; perguruan tinggi tidak termasuk. Murid per guru dan murid per sekolah menggambarkan beban layanan, bukan akses.</div>
+  </div>
+
+  <h3 class="th">Jumlah Sekolah, Murid, dan Guru per Kecamatan</h3>
+  <p class="sub">Klik judul kolom untuk mengurutkan. Klik baris untuk melihat kecamatan di peta.</p>
+  <div id="tabs" class="tabs"></div>
+  <div class="tools"><input id="q" type="search" placeholder="Cari kecamatan..." aria-label="Cari kecamatan"><button id="csv" type="button" class="btn">Unduh CSV</button></div>
+  <div class="scroll tblwrap"><table id="t" class="dt"></table></div>
+  <p id="tinfo" class="sub"></p>
+</section>
+
+<section id="metode">
+  <div class="lbl">Metodologi</div>
+  <h2>Alur Pengolahan Data</h2>
+  <p>Data BPS Kabupaten Rembang (tahun 2023) diklasifikasikan menjadi empat kelas dengan metode interval sama: lebar kelas = (maksimum − minimum + 1) ÷ 4, dibulatkan ke atas, sehingga batas kelas dihitung otomatis untuk setiap layer. Peta web dibuat dengan Leaflet.</p>
+</section>
+
+<section id="tim">
+  <div class="lbl">Tim</div>
+  <h2>Penyusun</h2>
+  <div class="cards"><div>Ditsa Ardiva Prananda Putra</div><div>Bambang Agus Herlambang</div><div>Ahmad Khoirul Anam</div></div>
+</section>
+
+<section id="rekomendasi">
+  <div class="lbl">Rekomendasi</div>
+  <h2>Tindak Lanjut</h2>
+  <div class="cards">
+    <div><h3>Tinjau Wilayah</h3>Bulu dan Sluke (21 sekolah) memiliki total sekolah terendah.</div>
+    <div><h3>Pendidikan Menengah</h3>Bulu, Gunem, Sedan, dan Pancur belum memiliki SMA; Pancur, Kragan, dan Sluke belum memiliki SMK.</div>
+    <div><h3>Penelitian Lanjutan</h3>Tambahkan jumlah penduduk usia sekolah, data perguruan tinggi dan madrasah, serta jarak tempuh.</div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="lbl">Kontak</div>
+  <h2>Hubungi Kami</h2>
+  <p style="text-align:center">24670065@std.upgris.ac.id<br>Universitas PGRI Semarang, Jl. Sidodadi Timur 24, Semarang</p>
+</section>
+
+<footer>Universitas PGRI Semarang · WebGIS Pendidikan Kabupaten Rembang</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
