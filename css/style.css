@@ -103,3 +103,35 @@ table.src th{background:#2E1065}
 #st-s,#st-m,#st-g{display:block}
 @media(max-width:860px){.tools{flex-direction:column}.dt{font-size:13px}}
 table.src{min-width:640px}
+
+/* ---------- referensi, kontak, footer ---------- */
+.refs{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.ref{display:flex;gap:14px;background:#fff;border:1px solid #E5E1F5;border-radius:10px;padding:12px 16px;text-align:left}
+.ref b{color:#0891B2;min-width:34px}
+.ref p{margin:0;line-height:1.6;overflow-wrap:anywhere}
+.ref a{color:#0891B2}
+.kontak{background:linear-gradient(160deg,#1E1B4B,#2E1065 60%,#4C1D95);border-radius:22px;padding:34px 22px;text-align:center;color:#fff}
+.kontak h2{color:#fff;margin:10px 0 20px}
+.kontak p{color:#ddd6fe}
+.pill{display:inline-block;background:#fff2;border-radius:20px;padding:5px 16px;font-size:11px;letter-spacing:2px;font-weight:700}
+.id{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px;margin:0 auto 22px}
+.id div{background:#fff1;border-radius:12px;padding:12px 16px;text-align:left;font-weight:600;font-size:17px}
+.id small{display:block;font-size:11px;letter-spacing:1.5px;color:#c4b5fd;font-weight:400;margin-bottom:2px}
+.kirim{display:inline-block;background:#F5A524;color:#1E1B4B;font-weight:700;text-decoration:none;padding:12px 28px;border-radius:10px;box-shadow:0 6px 16px #f5a52455}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:30px;text-align:left;max-width:1150px;margin:auto}
+.fcols b{display:block;margin-bottom:10px}
+.fcols p{color:#c4b5fd;line-height:1.6;margin:0}
+.fcols a{display:block;color:#c4b5fd;text-decoration:none;margin:6px 0}
+.fcols a:hover{color:#fff}
+.fbot{border-top:1px solid #fff3;margin-top:24px;padding-top:16px;font-size:13px;color:#c4b5fd}
+nav a.act{background:#EDE9FE;border-radius:8px;padding:2px 10px}
+@media(max-width:860px){.id{grid-template-columns:1fr}.fcols{grid-template-columns:1fr}}
+@media(max-width:860px){
+.cards div{min-width:calc(50% - 8px);padding:14px 10px}
+.cards.left>div,#tujuan .cards div,#rekomendasi .cards div{min-width:100%}
+.stat h3{font-size:28px}
+.tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:4px}
+.tab{white-space:nowrap}
+.tools{flex-direction:row}.tools .btn{padding:0 14px}
+.ref{flex-direction:column;gap:4px}
+}
