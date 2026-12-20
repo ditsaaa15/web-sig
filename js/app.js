@@ -47,12 +47,20 @@ function box(pos, html) {
   return c.addTo(map).getContainer();
 }
 function popup(p) {
-  const rows = JN.map((j, i) => `<tr><td>${j}</td><td>${p.s[i]}</td><td>${fmt(p.m[i])}</td><td>${fmt(p.g[i])}</td></tr>`).join('');
-  return `<b>Kec. ${p.n}</b> <small>(${p.coast ? 'pesisir' : 'pedalaman'})</small>
-  <table class="pp"><tr><th></th><th>Sekolah</th><th>Murid</th><th>Guru</th></tr>${rows}
-  <tr><th>Total</th><th>${p.S}</th><th>${fmt(p.M)}</th><th>${fmt(p.G)}</th></tr></table>
-  Murid per guru: <b>${fmt1(div(p.M, p.G))}</b><br>Sekolah swasta: <b>${p.SS}</b> dari ${p.S}<br>
-  <b>${CLS[cls(cur, p.val[cur])]}</b> (${LAYERS[cur]}: ${fmt(p.val[cur])})`;
+  const head = `<b>Kec. ${p.n}</b> <small>(${p.coast ? 'pesisir' : 'pedalaman'})</small>`;
+  const kelas = `<br><b>${CLS[cls(cur, p.val[cur])]}</b> (${LAYERS[cur]}: ${fmt(p.val[cur])})`;
+  if (cur < 4) {            // layer satu jenjang: hanya data jenjang itu
+    const i = cur;
+    return `${head}<table class="pp"><tr><th colspan="2">${JN[i]}</th></tr>
+    <tr><td>Sekolah</td><td><b>${p.s[i]}</b></td></tr>
+    <tr><td>Negeri</td><td>${p.sn[i]}</td></tr><tr><td>Swasta</td><td>${p.ss[i]}</td></tr>
+    <tr><td>Murid</td><td>${fmt(p.m[i])}</td></tr><tr><td>Guru</td><td>${fmt(p.g[i])}</td></tr>
+    <tr><td>Murid per guru</td><td>${fmt1(div(p.m[i], p.g[i]))}</td></tr></table>${kelas.slice(4)}`;
+  }
+  const key = cur === 4 ? 's' : cur === 5 ? 'm' : 'g', tot = cur === 4 ? p.S : cur === 5 ? p.M : p.G, nm = ['Sekolah', '', '', ''];
+  const lab = cur === 4 ? 'Sekolah' : cur === 5 ? 'Murid' : 'Guru';
+  const rows = JN.map((j, i) => `<tr><td>${j}</td><td>${fmt(p[key][i])}</td></tr>`).join('');
+  return `${head}<table class="pp"><tr><th>Jenjang</th><th>${lab}</th></tr>${rows}<tr><th>Total</th><th>${fmt(tot)}</th></tr></table>${kelas.slice(4)}`;
 }
 function init() {
   map = L.map('m', { scrollWheelZoom: false });
