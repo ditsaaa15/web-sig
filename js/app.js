@@ -172,3 +172,8 @@ $('#hasil').innerHTML = `<b>Ringkasan.</b> Kecamatan ${rank[0].n} paling banyak 
 const hd = $('header'), hb = $('#hb'), tutup = o => { hd.classList.toggle('open', o); hb.setAttribute('aria-expanded', o); };
 hb.onclick = () => tutup(!hd.classList.contains('open'));
 hd.querySelectorAll('a').forEach(a => a.onclick = () => tutup(false));
+
+/* ---------- penanda menu aktif ---------- */
+const navA = [...document.querySelectorAll('nav a')];
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) navA.forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-40% 0px -55% 0px' });
+navA.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
